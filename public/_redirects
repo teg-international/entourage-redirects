@@ -7,3 +7,7 @@
 # --- tonilocopizza.com ---
 http://tonilocopizza.com/*      https://www.tonilocopizza.com/:splat   301!
 https://tonilocopizza.com/*     https://www.tonilocopizza.com/:splat   301!
+
+# --- maison-coucou.com ---
+http://maison-coucou.com/*      https://www.maison-coucou.com/:splat   301!
+https://maison-coucou.com/*     https://www.maison-coucou.com/:splat   301!
