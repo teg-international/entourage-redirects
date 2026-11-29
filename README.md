@@ -30,4 +30,4 @@ The DNS of the Entourage domains stays with **LegalMatters** (Openprovider), so 
 | Bare domain | Redirects to | Website (Cloudflare Pages) |
 |---|---|---|
 | tonilocopizza.com | https://www.tonilocopizza.com | tonilocopizza.pages.dev |
-| maison-coucou.com | https://www.maison-coucou.com | maison-coucou.pages.dev (alias still claimed by the old designer's Netlify team – needs ownership verification or forwarding by LegalMatters) |
+| maison-coucou.com | https://www.maison-coucou.com | maison-coucou.pages.dev (not active yet) |
