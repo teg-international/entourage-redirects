@@ -11,3 +11,7 @@ https://tonilocopizza.com/*     https://www.tonilocopizza.com/:splat   301!
 # --- maison-coucou.com ---
 http://maison-coucou.com/*      https://www.maison-coucou.com/:splat   301!
 https://maison-coucou.com/*     https://www.maison-coucou.com/:splat   301!
+
+# --- dnd-amsterdam.com ---
+http://dnd-amsterdam.com/*       https://www.dnd-amsterdam.com/:splat   301!
+https://dnd-amsterdam.com/*      https://www.dnd-amsterdam.com/:splat   301!

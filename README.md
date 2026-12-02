@@ -31,3 +31,4 @@ The DNS of the Entourage domains stays with **LegalMatters** (Openprovider), so 
 |---|---|---|
 | tonilocopizza.com | https://www.tonilocopizza.com | tonilocopizza.pages.dev |
 | maison-coucou.com | https://www.maison-coucou.com | maison-coucou.pages.dev (not active yet) |
+| dnd-amsterdam.com | https://www.dnd-amsterdam.com | dnd-amsterdam.pages.dev (not active yet) |
