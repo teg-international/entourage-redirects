@@ -15,3 +15,27 @@ https://maison-coucou.com/*     https://www.maison-coucou.com/:splat   301!
 # --- dnd-amsterdam.com ---
 http://dnd-amsterdam.com/*       https://www.dnd-amsterdam.com/:splat   301!
 https://dnd-amsterdam.com/*      https://www.dnd-amsterdam.com/:splat   301!
+
+# --- the-entouragegroup.com ---
+http://the-entouragegroup.com/*         https://www.the-entouragegroup.com/:splat   301!
+https://the-entouragegroup.com/*        https://www.the-entouragegroup.com/:splat   301!
+
+# --- izakaya-restaurant.com ---
+http://izakaya-restaurant.com/*         https://www.izakaya-restaurant.com/:splat   301!
+https://izakaya-restaurant.com/*        https://www.izakaya-restaurant.com/:splat   301!
+
+# --- mrportersteakhouse.com ---
+http://mrportersteakhouse.com/*         https://www.mrportersteakhouse.com/:splat   301!
+https://mrportersteakhouse.com/*        https://www.mrportersteakhouse.com/:splat   301!
+
+# --- momo-amsterdam.com ---
+http://momo-amsterdam.com/*             https://www.momo-amsterdam.com/:splat   301!
+https://momo-amsterdam.com/*            https://www.momo-amsterdam.com/:splat   301!
+
+# --- the-duchess.com ---
+http://the-duchess.com/*                https://www.the-duchess.com/:splat   301!
+https://the-duchess.com/*               https://www.the-duchess.com/:splat   301!
+
+# --- the-butcher.com ---
+http://the-butcher.com/*                https://www.the-butcher.com/:splat   301!
+https://the-butcher.com/*               https://www.the-butcher.com/:splat   301!
