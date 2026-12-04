@@ -31,10 +31,11 @@ The DNS of the Entourage domains stays with **LegalMatters** (Openprovider), so 
 |---|---|---|
 | tonilocopizza.com | https://www.tonilocopizza.com | tonilocopizza.pages.dev |
 | maison-coucou.com | https://www.maison-coucou.com | maison-coucou.pages.dev (bare redirect live 2 Dec 2026) |
-| dnd-amsterdam.com | https://www.dnd-amsterdam.com | dnd-amsterdam.pages.dev (not active yet) |
-| the-entouragegroup.com | https://www.the-entouragegroup.com | the-entouragegroup.pages.dev (not active yet) |
-| izakaya-restaurant.com | https://www.izakaya-restaurant.com | izakaya-restaurant.pages.dev (not active yet) |
-| mrportersteakhouse.com | https://www.mrportersteakhouse.com | mrportersteakhouse.pages.dev (not active yet) |
-| momo-amsterdam.com | https://www.momo-amsterdam.com | momo-amsterdam.pages.dev (not active yet) |
-| the-duchess.com | https://www.the-duchess.com | the-duchess.pages.dev (not active yet) |
-| the-butcher.com | https://www.the-butcher.com | the-butcher.pages.dev (not active yet) |
+| dnd-amsterdam.com | https://www.dnd-amsterdam.com | dnd-amsterdam.pages.dev (live Dec 2026) |
+| the-entouragegroup.com | https://www.the-entouragegroup.com | the-entouragegroup.pages.dev (live 4 Dec 2026) |
+| izakaya-restaurant.com | https://www.izakaya-restaurant.com | izakaya-restaurant.pages.dev (live 4 Dec 2026) |
+| mrportersteakhouse.com | https://www.mrportersteakhouse.com | mrportersteakhouse.pages.dev (live 4 Dec 2026) |
+| momo-amsterdam.com | https://www.momo-amsterdam.com | momo-amsterdam.pages.dev (live 4 Dec 2026) |
+| the-duchess.com | https://www.the-duchess.com | the-duchess.pages.dev (live 4 Dec 2026) |
+| the-butcher.com | https://www.the-butcher.com | the-butcher.pages.dev (live 4 Dec 2026) |
+| shirkhan.com | https://www.shirkhan.com | shirkhan.pages.dev (not active yet) |

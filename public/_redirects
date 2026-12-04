@@ -39,3 +39,7 @@ https://the-duchess.com/*               https://www.the-duchess.com/:splat   301
 # --- the-butcher.com ---
 http://the-butcher.com/*                https://www.the-butcher.com/:splat   301!
 https://the-butcher.com/*               https://www.the-butcher.com/:splat   301!
+
+# --- shirkhan.com ---
+http://shirkhan.com/*                   https://www.shirkhan.com/:splat   301!
+https://shirkhan.com/*                  https://www.shirkhan.com/:splat   301!
